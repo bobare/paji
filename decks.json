@@ -1,0 +1,7 @@
+{
+  "decks": [
+    { "name": "Animals", "region": "Global", "emoji": "🐘", "premium": false,
+      "words": ["Elephant","Giraffe","Zebra","Lion","Leopard","Cheetah","Rhino","Hippo","Buffalo","Hyena","Warthog","Ostrich","Flamingo","Crocodile","Monkey","Baboon","Gorilla","Camel","Donkey","Goat","Cow","Chicken","Peacock","Penguin","Dolphin","Shark","Octopus","Frog","Chameleon","Snake"] },
+    { "name": "Movies", "words": ["The Lion Guard","Paddington","Wonka"] }
+  ]
+}
